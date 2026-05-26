@@ -1,6 +1,6 @@
 # Serviço Auditor DLQ
 
-## mMotivo da Escolha da Hexagonal
+## Motivo da Escolha da Hexagonal
 
 A estrutura escolhida para o desenvolvimento do projeto foi a **Arquitetura Hexagonal (Ports & Adapters)** pelos seguintes motivos:
 
